@@ -1,0 +1,6 @@
+<div class="registry">
+    <h1 changeColor class="registry__header">Реестр офисов</h1>
+    @for (item of items$ | async; track item.id) {
+        <app-office-registry-item [item]="item" />
+    }
+</div>
